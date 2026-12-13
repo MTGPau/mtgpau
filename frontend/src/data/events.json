@@ -78,21 +78,5 @@
         "image": null,
         "organizer": "https://unityleague.gg/api/organizers/355/",
         "results": []
-    },
-    {
-        "api_url": "https://unityleague.gg/api/events/52364/",
-        "name": "Chaos draft",
-        "date": "2026-12-11",
-        "start_time": "19:30:00",
-        "end_time": null,
-        "format": "LIMITED",
-        "category": "REGULAR",
-        "entry_fee": null,
-        "entry_fee_currency": "EUR",
-        "url": "https://unityleague.gg/events/52364/",
-        "description": "",
-        "image": null,
-        "organizer": "https://unityleague.gg/api/organizers/355/",
-        "results": []
     }
 ]
